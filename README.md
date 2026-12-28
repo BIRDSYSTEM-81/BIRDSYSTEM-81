@@ -5,7 +5,7 @@
 
 
 
- ####  - "My presence will be ornamental. You will find me a respectful, quiet, passive observer... of the truth." ― <br><br>
+ ####  - "I kneel at the altar of the rational." ― <br><br>
 
 <img src="https://file.garden/ajx045YOCGVBxMLP/acesexualIthink" width="150" >
 <img src="https://file.garden/ajx045YOCGVBxMLP/fluid" width="150" >
