@@ -5,8 +5,16 @@
 
 
 
- ####  - "I kneel at the altar of the rational." ― <br><br>
+ ##  - "I kneel at the altar of the rational." ― <br><br>
 
+ 
+### ──── ㅤㅤ<img width="30" alt="image" src="https://file.garden/ajx045YOCGVBxMLP/GFhvPfc.gif"> ㅤㅤ **Rani  ׁ ׅ  Soy** ㅤㅤ<img width="30" src="https://file.garden/ajx045YOCGVBxMLP/j8KifXe.gif"> <br>
+
+ Theyㅤ <img width="30" src="https://file.garden/ajx045YOCGVBxMLP/tEzsuaX.gif">ㅤ Them   ◡◡ㅤ────ㅤ <br>
+
+୨ৎ
+<br>
+<br>
 <img src="https://file.garden/ajx045YOCGVBxMLP/acesexualIthink" width="150" >
 <img src="https://file.garden/ajx045YOCGVBxMLP/fluid" width="150" >
 <img src="https://file.garden/ajx045YOCGVBxMLP/platonic" width="150" >
@@ -17,7 +25,7 @@
 ### **Number 1 Benoit Blanc glazer**
 <br>Please don&#39;t Add me anywhere unless I know you or I say so.</em><br><em>I LOVE Knives Out, F1, Marvel/MCU, PHM, IronLung, making OCs, and meeting others with similar interests<br> Currently busy with school and might never be online #sad</em><br> I am super ultra nice fr and do not mind listening to/reading yaps (i myself don't really talk/reply that much) <br> Feel free to check out my pages and cool fellow birds in my following list anytime <3 <br>
 
-<p align="center"><a href="https://raneesart.carrd.co/" id="" target="_blank">Art Commissions</a> - <a href="">Strawpage</a></p> <br>
+<p align="center"><a href="https://raneesart.carrd.co/" id="" target="_blank">Art Commissions</a> - <a href="https://raniblanc.straw.page/">Strawpage</a></p> <br>
 
 <img src="https://file.garden/ajx045YOCGVBxMLP/%D8%A8%D8%AF%D9%88%D9%86%20%D8%A7%D8%B3%D9%85128_20261227185453.png" width="500">
 
